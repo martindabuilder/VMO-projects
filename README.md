@@ -3,4 +3,4 @@ The task for this project was creating a system of film recommendations, using d
 For the project were chosen Kmeans, Nearest Neighbor and Random Forest Regressor.
 
 Each of the listed algorithms were used to recommend 5 films each, based on similarities to already watched movies (movies such as "Toy Story").
-Each algorith has its seperate functions and output.
+Each algorith has its seperate functions and visual output, saved under the folder "plots".
