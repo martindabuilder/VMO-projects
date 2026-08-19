@@ -17,8 +17,8 @@ warnings.filterwarnings("ignore")
 sns.set_theme(style="white")
 
 #Loading Data set and engineering
-movies = pd.read_csv(r"C:\Users\User\Desktop\saitchetaproekti\vmo proekt\data\movies.csv")
-ratings = pd.read_csv(r"C:\Users\User\Desktop\saitchetaproekti\vmo proekt\data\ratings.csv")
+movies = pd.read_csv("/data/movies.csv")
+ratings = pd.read_csv("/data/ratings.csv")
 movies['genres_list'] = movies['genres'].apply(lambda x: x.split('|') if isinstance(x, str) else [])
 
 rating_stats = ratings.groupby('movieId')['rating'].agg(['mean','count']).reset_index()
